@@ -13,7 +13,7 @@ That's it! The analyzer uses Python's built-in `urllib` (no external dependencie
 Set these in your Railway deployment or local `.env`:
 
 ```env
-OPENROUTER_API_KEY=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
+OPENROUTER_API_KEY=your-openrouter-api-key-here
 DB_HOST=metro.proxy.rlwy.net
 DB_PORT=43934
 DB_USER=root
