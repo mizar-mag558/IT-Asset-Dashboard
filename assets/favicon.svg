@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-label="SmartStockroom favicon">
+  <defs>
+    <linearGradient id="faviconGradient" x1="32" y1="208" x2="224" y2="48" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#1d4ed8"/>
+      <stop offset="1" stop-color="#7dd3fc"/>
+    </linearGradient>
+  </defs>
+  <path
+    d="M54 178c28-30 50-45 72-51 25-6 46-1 63 7 15 6 31 7 48 5 6-1 10 7 5 12l-44 42c-4 4-10 4-14 1l-10-8c-18 18-26 39-27 65 0 7-7 12-14 9l-10-4c-4-2-7-6-7-11 0-32-4-58-15-76-16-25-51-21-81 11-7 7-18 5-23-4l-7-12c-3-5-2-11 2-15Z"
+    fill="url(#faviconGradient)"
+  />
+  <circle cx="132" cy="82" r="27" fill="url(#faviconGradient)"/>
+  <path d="M132 82l10-28" stroke="#0b1220" stroke-width="4" stroke-linecap="round"/>
+  <path d="M132 82l22-13" stroke="#0b1220" stroke-width="4" stroke-linecap="round"/>
+</svg>

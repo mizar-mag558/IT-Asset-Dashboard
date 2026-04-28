@@ -1,0 +1,5 @@
+config/google.php
+config/db.local.php
+.DS_Store
+*.log
+api/Python/_cache/
