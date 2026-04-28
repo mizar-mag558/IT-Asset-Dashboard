@@ -265,7 +265,7 @@ This project was built for the Comcast SmartStockroom Light Hackathon Challenge.
 
 
 
-SetEnv OPENROUTER_API_KEY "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"
+SetEnv OPENROUTER_API_KEY "your-openrouter-api-key-here"
 SetEnv OPENROUTER_MODEL "openai/gpt-oss-20b:free"
 
 # ADD THIS TO THE BOTTOM OF THE HTTPD.CONF FILE
